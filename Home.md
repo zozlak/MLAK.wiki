@@ -3,7 +3,7 @@
 * [Instalacja](https://github.com/zozlak/MLAK/wiki/1.1-Instalacja)
   * [Korzystanie z programu RStudio](https://github.com/zozlak/MLAK/wiki/1.1.1-Korzystanie-z-programu-RStudio)
 * [Koncepcja](https://github.com/zozlak/MLAK/wiki/1.2-Koncepcja)
-* [Plik danych](https://github.com/zozlak/MLAK/wiki/1.3-Plik-danych)
+* [Pliki danych](https://github.com/zozlak/MLAK/wiki/1.3-Pliki-danych)
 * [Plik definicji odbiorców](https://github.com/zozlak/MLAK/wiki/1.4-Plik-definicji-odbiorc%C3%B3w)
 * [Szablon raportu](https://github.com/zozlak/MLAK/wiki/1.5-Szablon-raportu)
   * [Formatowanie tekstu](https://github.com/zozlak/MLAK/wiki/1.5.1-Formatowanie-tekstu)
