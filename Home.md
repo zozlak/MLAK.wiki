@@ -11,7 +11,7 @@
   * [Obliczanie statystyk dla podgrup](https://github.com/zozlak/MLAK/wiki/1.5.3-Obliczanie-statystyk-dla-podgrup)
   * [Tabele](https://github.com/zozlak/MLAK/wiki/1.5.4-Tabele)
     * [Tabele w markdown](https://github.com/zozlak/MLAK/wiki/1.5.4.1-Tabele-w-markdown)
-    * [Tabele w LaTeX-u](https://github.com/zozlak/MLAK/wiki/1.5.4.1-Tabele-w-LaTeX-u)
+    * [Tabele w LaTeX-u](https://github.com/zozlak/MLAK/wiki/1.5.4.2-Tabele-w-LaTeX-u)
     * [Tabele o nieznanej z góry liczbie wierszy](https://github.com/zozlak/MLAK/wiki/1.5.4.3-Tabele-o-nieznanej-z-g%C3%B3ry-liczbie-wierszy)
   * [Wykresy](https://github.com/zozlak/MLAK/wiki/1.5.5-Wykresy)
     * [Wykresy rozrzutu](https://github.com/zozlak/MLAK/wiki/1.5.5.1-Wykresy-rozrzutu)
