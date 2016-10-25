@@ -1,6 +1,16 @@
+#######################################
+#
+# Skrypt kompilujący poszczególne pliki wiki GitHub-a w jeden dokument HTML/PDF:
+# - dodając nagłówki na podstawie nazw plików
+# - korygując odniesienia do obrazków, tak by pandoc mógł je znaleźć lokalnie
+# - korygując linki wewnątrz dokumentu (HTML) lub usuwając linki wewnątrz dokumentu (PDF)
+#
+#######################################
+
+# możliwe wartości: html/pdf
 format = 'html'
 
-#########
+#######################################
 
 pliki = list.files('.', '^[0-9].*md$')
 kolejnosc = substr(paste0(gsub('[^0-9]', '', pliki), '00000'), 1, 6)
