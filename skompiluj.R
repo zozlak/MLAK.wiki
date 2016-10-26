@@ -16,7 +16,7 @@ tytul = 'MLAK - pakiet dedykowany obsłudze ogólnopolskiego systemu monitorowan
 rozdzialy = c('# 1. Dokumentacja użytkownika', '# 2. Dokumentacja techniczna')
 nrRozdzialu = 0
 
-razem = c('---', paste0('title: ', tytul), 'output:', 'html_document:', '  pdf_document:', '    toc: yes', '    toc_depth: 1', '---', '')
+razem = c('---', paste0('title: ', tytul), 'output:', '  html_document:', '  pdf_document:', '    toc: yes', '    toc_depth: 1', '---', '')
 if (format == 'html') {
   razem = c(razem, readLines('Home.md'))
   razem = sub('^## (.+)', '1. **\\1**', razem)
@@ -39,9 +39,9 @@ for (plik in pliki) {
 
 razem = gsub('[(]https://raw.githubusercontent.com/wiki/zozlak/MLAK/(.+)[.]png[)]', '(\\1.png)', razem)
 if (format == 'pdf') {
-  razem = gsub('\\[(.*)\\]\\(https://github.com/zozlak/MLAK/wiki/.*\\)', '\\1', razem)
+  razem = gsub('\\[([^]]*)\\]\\(https://github.com/zozlak/MLAK/wiki/[^)]*\\)', '\\1', razem)
 }else {
-  razem = gsub('[(]https://github.com/zozlak/MLAK/wiki/(.*)[)]', '(#\\1)', razem)
+  razem = gsub('[(]https://github.com/zozlak/MLAK/wiki/([^)]*)[)]', '(#\\1)', razem)
 }
 writeLines(razem, 'razem.md')
 
